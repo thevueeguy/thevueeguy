@@ -24,7 +24,7 @@
 
 **Senior Frontend Engineer at Sense.** I build design systems, real-time interfaces for AI agents, and data visualisations that hold up with real data. React, TypeScript and Next.js in production since 2022.
 
-## 作品 · Built for fun
+## Built for fun
 
 | Project | What it does |
 | --- | --- |
@@ -33,7 +33,7 @@
 | [**Joyzai Tree Visualizer**](https://joyzai-tree-visualizer.vercel.app/) · [code](https://github.com/thevueeguy/joyzai-tree-visualizer) | Paste any JSON and it grows into an interactive, animated tree. An Angular build, 43 minutes from the first commit to the last. |
 | [**This portfolio**](https://sharad.space) · [code](https://github.com/thevueeguy/portfolio-v3) | One set of content in three visual worlds, Sora, Rakugaki and Hanabi, with three.js scenes and Web Audio sound. Built with Next.js 16. |
 
-## 技 · Tools
+## Tools
 
 <p>
   <picture>
@@ -44,7 +44,7 @@
 
 Also: Server-Sent Events, Jotai, SQL with Sequelize, Playwright, axe-core, Jasmine and Karma.
 
-## 記録 · On GitHub
+## On GitHub
 
 <p align="center">
   <picture>
