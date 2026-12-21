@@ -78,8 +78,8 @@ Before that, I interned at Disecto Technologies, building the UI for a privacy s
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,d3,angular,redux,nodejs,express,html,css,figma,git,vercel&amp;perline=8&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,d3,angular,redux,nodejs,express,html,css,figma,git,vercel&amp;perline=8&amp;theme=light" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, three.js, D3.js, Angular, Redux, Node.js, Express, HTML, CSS, Figma, Git, Vercel" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cd3%2Cangular%2Credux%2Cnodejs%2Cexpress%2Chtml%2Ccss%2Cfigma%2Cgit%2Cvercel&amp;perline=8&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cd3%2Cangular%2Credux%2Cnodejs%2Cexpress%2Chtml%2Ccss%2Cfigma%2Cgit%2Cvercel&amp;perline=8&amp;theme=light" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, three.js, D3.js, Angular, Redux, Node.js, Express, HTML, CSS, Figma, Git, Vercel" />
   </picture>
 </p>
 
