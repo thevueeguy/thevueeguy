@@ -8,8 +8,8 @@
 <p align="center">
   <a href="https://sharad.space">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=FF4D9D&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=44&amp;lines=Design+systems+teams+love;AI+agent+interfaces+that+stream+in+real+time;Data+stories+that+survive+real+data;Now+building+Pahunch%2C+an+open+accessibility+tracker" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=D81B50&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=44&amp;lines=Design+systems+teams+love;AI+agent+interfaces+that+stream+in+real+time;Data+stories+that+survive+real+data;Now+building+Pahunch%2C+an+open+accessibility+tracker" alt="Design systems teams love. AI agent interfaces that stream in real time. Data stories that survive real data. Now building Pahunch, an open accessibility tracker." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=FF4D9D&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=44&amp;lines=Design+systems+teams+love;AI+agent+interfaces+that+stream+in+real+time;Data+stories+that+survive+real+data" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3200&amp;pause=900&amp;color=D81B50&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=44&amp;lines=Design+systems+teams+love;AI+agent+interfaces+that+stream+in+real+time;Data+stories+that+survive+real+data" alt="Design systems teams love. AI agent interfaces that stream in real time. Data stories that survive real data." />
   </picture>
   </a>
 </p>
@@ -23,47 +23,6 @@
 </p>
 
 **Senior Frontend Engineer at Sense.** I build design systems, real-time interfaces for AI agents, and data visualisations that hold up with real data. React, TypeScript and Next.js in production since 2022.
-
-## 今 · Building now: Pahunch
-
-[**Pahunch**](https://pahunch-tau.vercel.app) is an open tracker of how accessible India's SEBI-regulated investing platforms are. SEBI requires brokers, exchanges, depositories, fund houses and registrars to make their websites and apps accessible, with audits and fixes due by **31 January 2027**.
-
-- A GitHub Actions job scans the home pages of 29 platforms every week with Playwright and axe-core (WCAG 2.1 A and AA) and commits the results.
-- Every failing element is published with the WCAG rule it breaks and a guide to fixing it.
-- Every past scan stays in the repo, so anyone can check who is improving.
-- Code is MIT-licensed and the data is CC BY 4.0.
-
-<p>
-  <a href="https://github.com/thevueeguy/pahunch">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=thevueeguy&amp;bg_color=0d0a22&amp;title_color=ff4d9d&amp;text_color=aaa4d2&amp;icon_color=b06bff&amp;border_color=2a2350&amp;repo=pahunch&amp;description_lines_count=2" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thevueeguy&amp;bg_color=fff7ee&amp;title_color=d81b50&amp;text_color=4d4873&amp;icon_color=ff7a45&amp;border_color=ecd9cc&amp;repo=pahunch&amp;description_lines_count=2" alt="pahunch repository: open, reproducible accessibility tracker for India&#x27;s SEBI-regulated investing platforms" />
-  </picture>
-  </a>
-</p>
-
-[Live tracker](https://pahunch-tau.vercel.app) · [Code and data](https://github.com/thevueeguy/pahunch) · [Methodology](https://pahunch-tau.vercel.app/methodology/)
-
-## 仕事 · At work
-
-My day-to-day work is in private repos. This is what it covers.
-
-**Sense** · Senior Software Engineer, Frontend (Apr 2025 – now) · Software Engineer, Frontend (Mar 2024 – Apr 2025)
-
-- Built the UI for creating prompt-driven, multi-channel conversational agent workflows, with live execution streamed to the browser over Server-Sent Events.
-- Lead platform-wide UI initiatives: shared tools and frameworks, PR reviews and support for teammates. I own features end to end, from the PRD and the frontend–backend contract to rollout.
-- Built accessible, reusable components for Genesis, Sense's in-house design system, and contribute to its upgrades: scripts, accessibility improvements, component reviews and consistency checks.
-- Built the candidate-matching UI on top of ML-based scoring and ranking, plus analytics dashboards with custom Pie and Sankey charts.
-- Was the only frontend developer on two AI products at the CodeFiesta hackathon, **AI on the Fly** and **AI Listers**, and delivered both production-ready UIs in two weeks.
-- Received the **Star Senior Engineer Award (Frontend)** for contributions to product development and UI performance.
-
-**Kloudspot** · Software Engineer, Frontend (Jun 2023 – Feb 2024)
-
-- Refactored 170+ JavaScript files, removing 2,000+ lines and improving load times.
-- Built a D3 system for user-configured dynamic Sankey graphs.
-- Merged two Java servers into a single Express service, and set up Gulp build scripts and unit tests with Jasmine and Karma.
-
-Before that, I interned at Disecto Technologies, building the UI for a privacy suite that scans 5+ database types for personal data and moving it from React 18 to Next.js 13.
 
 ## 作品 · Built for fun
 
