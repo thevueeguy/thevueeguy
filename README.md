@@ -24,15 +24,6 @@
 
 **Senior Frontend Engineer at Sense.** I build design systems, real-time interfaces for AI agents, and data visualisations that hold up with real data. React, TypeScript and Next.js in production since 2022.
 
-## Built for fun
-
-| Project | What it does |
-| --- | --- |
-| [**Poker Royale**](https://sharad-kushwah-poker.vercel.app/) | Texas Hold'em against bots that weigh their odds with Monte Carlo simulation, and a dealer who talks and takes voice commands. Two phones can pair by QR code and play without a server. No audio files, and 48 tests. |
-| [**Tekken Arena**](https://tekken-arena.vercel.app/) | A ranking ladder for three friends who play Tekken 8. Its Elo rating counts the character too, so a win with a weak pick earns more. Built between Saturday night and Sunday lunch. |
-| [**Joyzai Tree Visualizer**](https://joyzai-tree-visualizer.vercel.app/) · [code](https://github.com/thevueeguy/joyzai-tree-visualizer) | Paste any JSON and it grows into an interactive, animated tree. An Angular build, 43 minutes from the first commit to the last. |
-| [**This portfolio**](https://sharad.space) · [code](https://github.com/thevueeguy/portfolio-v3) | One set of content in three visual worlds, Sora, Rakugaki and Hanabi, with three.js scenes and Web Audio sound. Built with Next.js 16. |
-
 ## Tools
 
 <p>
