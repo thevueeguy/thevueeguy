@@ -1,78 +1,58 @@
-<h2 align="center">नमस्कारम् — I'm Sharad Kushwah</h2>
+# Sharad Kushwah
 
-<p align="center">
-  Senior Frontend Engineer at <b>Sense</b>, building interfaces for prompt-driven AI agent
-  workflows.<br/>
-  I care about the boring parts: render cost, state that doesn't lie, and UI that survives real data.
-</p>
+**Senior Frontend Engineer at Sense.** I build design systems, real-time interfaces for AI agents, and data visualisations that hold up with real data. React, TypeScript and Next.js in production since 2022.
 
-<p align="center">
-  <a href="https://sharad.pro"><img src="https://img.shields.io/badge/Portfolio-sharad.pro-0e75b6?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sharad-kushwah/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/sharadrkushwah"><img src="https://img.shields.io/badge/X-@sharadrkushwah-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:sharadrkushwah@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-c14438?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+[Portfolio](https://sharad.space) · [Résumé (PDF)](https://sharad.space/Sharad_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sharad-kushwah/) · [X](https://x.com/sharadrkushwah) · [sharadrkushwah@gmail.com](mailto:sharadrkushwah@gmail.com)
+
+## Building now: Pahunch
+
+[**Pahunch**](https://pahunch-tau.vercel.app) is an open tracker of how accessible India's SEBI-regulated investing platforms are. SEBI requires brokers, exchanges, depositories, fund houses and registrars to make their websites and apps accessible, with audits and fixes due by **31 January 2027**.
+
+- A GitHub Actions job scans the home pages of 29 platforms every week with Playwright and axe-core (WCAG 2.1 A and AA) and commits the results.
+- Every failing element is published with the WCAG rule it breaks and a guide to fixing it.
+- Every past scan stays in the repo, so anyone can check who is improving.
+- Code is MIT-licensed and the data is CC BY 4.0.
+
+[Live tracker](https://pahunch-tau.vercel.app) · [Code and data](https://github.com/thevueeguy/pahunch) · [Methodology](https://pahunch-tau.vercel.app/methodology/)
+
+## At work
+
+My day-to-day work is in private repos. This is what it covers.
+
+**Sense** · Senior Software Engineer, Frontend (Apr 2025 – now) · Software Engineer, Frontend (Mar 2024 – Apr 2025)
+
+- Built the UI for creating prompt-driven, multi-channel conversational agent workflows, with live execution streamed to the browser over Server-Sent Events.
+- Lead platform-wide UI initiatives: shared tools and frameworks, PR reviews and support for teammates. I own features end to end, from the PRD and the frontend–backend contract to rollout.
+- Built accessible, reusable components for Genesis, Sense's in-house design system, and contribute to its upgrades: scripts, accessibility improvements, component reviews and consistency checks.
+- Built the candidate-matching UI on top of ML-based scoring and ranking, plus analytics dashboards with custom Pie and Sankey charts.
+- Was the only frontend developer on two AI products at the CodeFiesta hackathon, **AI on the Fly** and **AI Listers**, and delivered both production-ready UIs in two weeks.
+- Received the **Star Senior Engineer Award (Frontend)** for contributions to product development and UI performance.
+
+**Kloudspot** · Software Engineer, Frontend (Jun 2023 – Feb 2024)
+
+- Refactored 170+ JavaScript files, removing 2,000+ lines and improving load times.
+- Built a D3 system for user-configured dynamic Sankey graphs.
+- Merged two Java servers into a single Express service, and set up Gulp build scripts and unit tests with Jasmine and Karma.
+
+Before that, I interned at Disecto Technologies, building the UI for a privacy suite that scans 5+ database types for personal data and moving it from React 18 to Next.js 13.
+
+## Built for fun
+
+| Project | What it does |
+| --- | --- |
+| [**Poker Royale**](https://sharad-kushwah-poker.vercel.app/) | Texas Hold'em against bots that weigh their odds with Monte Carlo simulation, and a dealer who talks and takes voice commands. Two phones can pair by QR code and play without a server. No audio files, and 48 tests. |
+| [**Tekken Arena**](https://tekken-arena.vercel.app/) | A ranking ladder for three friends who play Tekken 8. Its Elo rating counts the character too, so a win with a weak pick earns more. Built between Saturday night and Sunday lunch. |
+| [**Joyzai Tree Visualizer**](https://joyzai-tree-visualizer.vercel.app/) · [code](https://github.com/thevueeguy/joyzai-tree-visualizer) | Paste any JSON and it grows into an interactive, animated tree. An Angular build, 43 minutes from the first commit to the last. |
+| [**This portfolio**](https://sharad.space) · [code](https://github.com/thevueeguy/portfolio-v3) | One set of content in three visual worlds, Sora, Rakugaki and Hanabi, with three.js scenes and Web Audio sound. Built with Next.js 16. |
+
+## Tools
+
+- **Core:** TypeScript, React, Next.js, Tailwind CSS, Server-Sent Events, Figma
+- **Data and 3D:** D3.js, three.js
+- **Also:** Angular and AngularJS, Redux, Jotai, Node.js and Express, SQL with Sequelize, Playwright, axe-core, Jasmine and Karma
 
 ---
 
-### What I'm working on
+My GitHub bio says *"I like bugs :p"*, and it isn't a joke: the interesting ones are never in the code you suspect.
 
-- **Agent workflow UI @ Sense** — real-time execution views for conversational agents, where the
-  interface has to stay readable while the model is still thinking.
-- **Genesis Design System** — building the shared component layer so product teams stop
-  re-inventing the same dropdown.
-- **Chasing bugs** — my bio says *"I like bugs :p"* and it wasn't a joke. The interesting ones are
-  never in the code you suspect.
-
-### Selected work
-
-| Project | What it is | |
-| --- | --- | --- |
-| **[Portfolio](https://github.com/thevueeguy/sharad-kushwah-portfolio)** | Next.js + Sanity CMS portfolio with Framer Motion transitions | [sharad.pro](https://sharad.pro) |
-| **[Joyzai Tree Visualizer](https://github.com/thevueeguy/joyzai-tree-visualizer)** | Angular app that turns arbitrary JSON into an interactive hierarchy — animated nodes, tooltips, auto-centering | [demo](https://joyzai-tree-visualizer.vercel.app/) |
-| **[Swipe Shop](https://github.com/thevueeguy/swipe-shop)** | Swipe-to-shop storefront, one React codebase shipped to web, iOS and Android via Capacitor | — |
-| **[Ridersspot](https://github.com/thevueeguy/Ridersspot-spring)** | Bike reservation system — Spring Boot + MongoDB + JWT auth, with a [React client](https://github.com/thevueeguy/ridersspot) | — |
-
-### Previously
-
-Refactored 170+ files at **Kloudspot**, cutting 2,000+ lines and measurably improving load time.
-UI architect on INCOG data classification at **Disecto**.
-
-### Stack
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,angular,redux,tailwind,nodejs,java,spring,mongodb,git,vercel&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,redux,tailwind,nodejs,java,spring,mongodb,git,vercel&theme=light" alt="TypeScript, React, Next.js, Angular, Redux, Tailwind, Node.js, Java, Spring, MongoDB, Git, Vercel" />
-  </picture>
-</p>
-
-<details>
-<summary><b>GitHub activity</b> — most of my day job lives in private repos, so read these as a floor, not a ceiling</summary>
-<br/>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thevueeguy&theme=github_dark" />
-    <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thevueeguy&theme=github" alt="Top languages by repository" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thevueeguy&theme=github_dark" />
-    <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thevueeguy&theme=github" alt="Most committed languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thevueeguy&theme=github_dark" />
-    <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thevueeguy&theme=github" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thevueeguy&utcOffset=5.5&theme=github_dark" />
-    <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thevueeguy&utcOffset=5.5&theme=github" alt="Commits by time of day" />
-  </picture>
-</p>
-
-</details>
-
-<p align="center"><sub>Open to interesting frontend problems — <a href="mailto:sharadrkushwah@gmail.com">mail me</a>.</sub></p>
+Have a product that deserves a great interface, or a hard frontend problem? Write to [sharadrkushwah@gmail.com](mailto:sharadrkushwah@gmail.com).
